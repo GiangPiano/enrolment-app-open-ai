@@ -36,4 +36,4 @@ cursor.executemany(
 conn.commit()
 conn.close()
 
-print("Database initialized with 10 students.")
+print(f"Database initialized with {len(students)} students.")
